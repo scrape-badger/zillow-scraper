@@ -1,0 +1,95 @@
+{
+  "query": "Brooklyn",
+  "results": [
+    {
+      "display": "Brooklyn, New York, NY",
+      "region_id": 37607,
+      "region_type": "borough",
+      "latitude": 40.64504662780215,
+      "longitude": -73.94795062017789,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn Park, MN",
+      "region_id": 17191,
+      "region_type": "city",
+      "latitude": 45.11118519477523,
+      "longitude": -93.35049913472626,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn, MI",
+      "region_id": 30614,
+      "region_type": "city",
+      "latitude": 42.10898279638796,
+      "longitude": -84.21793035623936,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn Center, MN",
+      "region_id": 37609,
+      "region_type": "city",
+      "latitude": 45.068079109661255,
+      "longitude": -93.3161107551095,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn, OH",
+      "region_id": 21623,
+      "region_type": "city",
+      "latitude": 41.43485538531052,
+      "longitude": -81.749765522155,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn, CT",
+      "region_id": 3836,
+      "region_type": "city",
+      "latitude": 41.78684508177719,
+      "longitude": -71.95459966924558,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn Park, MD",
+      "region_id": 44334,
+      "region_type": "city",
+      "latitude": 39.21911671698354,
+      "longitude": -76.61148455423434,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn Heights, OH",
+      "region_id": 37611,
+      "region_type": "city",
+      "latitude": 41.417802264255016,
+      "longitude": -81.66794206296599,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn, IA",
+      "region_id": 10570,
+      "region_type": "city",
+      "latitude": 41.75642571748538,
+      "longitude": -92.44320638704137,
+      "zpid": null,
+      "metro_id": null
+    },
+    {
+      "display": "Brooklyn, WI",
+      "region_id": 37608,
+      "region_type": "city",
+      "latitude": 42.84171207216503,
+      "longitude": -89.40517118521039,
+      "zpid": null,
+      "metro_id": null
+    }
+  ]
+}

@@ -1,0 +1,2620 @@
+{
+  "building": {
+    "url": "https://www.zillow.com/apartments/chicago-il/amli-west-loop/CgHq8P/",
+    "lot_id": "2734141464",
+    "zpid": "457042700",
+    "name": "AMLI West Loop",
+    "building_type": "FOR_RENT",
+    "home_types": [
+      "apartment"
+    ],
+    "provider_listing_id": "494nrrraejuub",
+    "street_address": "205 S Peoria St",
+    "full_address": "205 S Peoria St, Chicago, IL 60607",
+    "city": "Chicago",
+    "state": "IL",
+    "zipcode": "60607",
+    "county": "Cook County",
+    "country": "USA",
+    "neighborhood": "Near West Side",
+    "latitude": 41.879008,
+    "longitude": -87.649385,
+    "time_zone": "America/Chicago",
+    "phone": "(224) 344-3930",
+    "contact_name": "Leasing Agent",
+    "rental_applications_accepted": "NOT_ELIGIBLE",
+    "currency": "USD",
+    "rent_min": 2402,
+    "rent_max": 5482,
+    "base_rent_min": 2302,
+    "base_rent_max": 6567,
+    "list_price_includes_required_fees": true,
+    "units_available": 27,
+    "unit_count": 27,
+    "description": "AMLI West Loop puts you where Chicago is happening. Located at Peoria and Adams, these West Loop apartments put you directly across from Mary Bartelme Park and within a five-minute walk of Randolph Street's legendary Restaurant Row. And Fulton Market's chef-driven restaurants are just a little further down the way. The nearby UIC-Halsted Blue Line station gets you downtown in minutes, connecting you to the entire network of CTA trains. Back home, a 24-hour doorman handles the details while you head to the rooftop pool and spa-cabanas, firepits, skyline views, and more. Grab coffee in the exclusive resident lounge, hit the fitness center, let your dog run - our West Loop apartments have all you need. Every residence comes with floor-to-ceiling windows, in-unit laundry, keyless entry, and large custom closets. No upgrades required. Live where the West Loop is done right.",
+    "building_details": [
+      "275 units",
+      "19 stories",
+      "built in 2019"
+    ],
+    "amenities": [
+      "Disabled Access: Wheelchair Access",
+      "Club House",
+      "Fitness Center: Outdoor Fitness Area",
+      "Library",
+      "Laundry: In Unit",
+      "Swimming Pool: Rooftop Resort-Style Pool & Spa With Cabanas",
+      "Courtyard: Outdoor Lounging Area With Hammock And Lawn Space",
+      "Sundeck",
+      "24 Hour Doorman",
+      "Elevator",
+      "Guest Suite: Guest Suite Available",
+      "Package Service: Package Receiving Room With Fridge For Perishables",
+      "Storage Space: Bike Storage Available"
+    ],
+    "unit_features": [
+      "Dishwasher",
+      "Dryer",
+      "Washer",
+      "Air Conditioning",
+      "Furnished: Furnished Units Available",
+      "Pets Allowed: Dog Friendly"
+    ],
+    "policies": [
+      "Parking Garage With Reseved Spaces",
+      "Valet Parking: Tide Cleaners Dry Cleaning Valet Service"
+    ],
+    "special_features": [
+      "Breatheasy Smoke-Free Community - Inside And Out",
+      "Complimentary Coffee Service",
+      "Free Internet: Complimentary WiFi In Common Areas",
+      "Green Globes Certified",
+      "Pet Care: Dog Park And Pet Spa"
+    ],
+    "special_offers": [
+      "Leasing Promotion: Lease today and receive either a $2,000 gift card or $1,500 off. T&C apply, see office for details."
+    ],
+    "office_hours": [
+      "Mon - Fri: 10:00AM - 6:00PM",
+      "Sat: 10:00AM - 6:00PM",
+      "Sun: Closed"
+    ],
+    "allowed_pets": [
+      "Cats",
+      "Large dogs",
+      "Small dogs"
+    ],
+    "walk_score": 97,
+    "transit_score": 94,
+    "bike_score": 90,
+    "is_waitlisted": false,
+    "is_low_income": false,
+    "is_senior_housing": false,
+    "is_student_housing": false,
+    "floor_plans": [
+      {
+        "name": "E3",
+        "beds": 0.0,
+        "baths": 1.0,
+        "sqft": 577,
+        "price_min": 2402,
+        "price_max": 2422,
+        "base_rent_min": 2302,
+        "base_rent_max": 3102,
+        "required_monthly_fee_min": 100,
+        "required_monthly_fee_max": 100,
+        "available_from_utc": 1797667200.0,
+        "available_from_at": "2026-12-19T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/8142f3bdb6f5e613a4b2938bda78eab1-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/8142f3bdb6f5e613a4b2938bda78eab1-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-507",
+            "zpid": "461454903",
+            "beds": 0.0,
+            "baths": 1.0,
+            "sqft": 577,
+            "price": 2402,
+            "base_rent": 2302,
+            "required_monthly_fee_min": 100,
+            "required_monthly_fee_max": 100,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-607",
+            "zpid": "465772834",
+            "beds": 0.0,
+            "baths": 1.0,
+            "sqft": 577,
+            "price": 2412,
+            "base_rent": 2312,
+            "required_monthly_fee_min": 100,
+            "required_monthly_fee_max": 100,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-710",
+            "zpid": "459621382",
+            "beds": 0.0,
+            "baths": 1.0,
+            "sqft": 581,
+            "price": 2422,
+            "base_rent": 2322,
+            "required_monthly_fee_min": 100,
+            "required_monthly_fee_max": 100,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1797667200.0,
+            "available_from_at": "2026-12-19T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 3
+      },
+      {
+        "name": "A2c",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 644,
+        "price_min": 2883,
+        "price_max": 2883,
+        "base_rent_min": 2758,
+        "base_rent_max": 3694,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/df5fca8016fce3706e88e432edbea613-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/df5fca8016fce3706e88e432edbea613-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-626",
+            "zpid": "2081601010",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 644,
+            "price": 2883,
+            "base_rent": 2758,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A2",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 628,
+        "price_min": 3008,
+        "price_max": 3008,
+        "base_rent_min": 2883,
+        "base_rent_max": 3838,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": 1796889600.0,
+        "available_from_at": "2026-12-10T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/86eb06fc2e3138f61e39eedaa3dc82a6-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/86eb06fc2e3138f61e39eedaa3dc82a6-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-1018",
+            "zpid": "466046299",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 628,
+            "price": 3008,
+            "base_rent": 2883,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1796889600.0,
+            "available_from_at": "2026-12-10T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A3b",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 696,
+        "price_min": 3060,
+        "price_max": 3110,
+        "base_rent_min": 2935,
+        "base_rent_max": 3986,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/2e49177c08b9af47a57ad687c97e7fef-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/2e49177c08b9af47a57ad687c97e7fef-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-503",
+            "zpid": "461671336",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 714,
+            "price": 3060,
+            "base_rent": 2935,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-703",
+            "zpid": "464285023",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 714,
+            "price": 3080,
+            "base_rent": 2955,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-803",
+            "zpid": "464959024",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 714,
+            "price": 3090,
+            "base_rent": 2965,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1003",
+            "zpid": "466323519",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 696,
+            "price": 3110,
+            "base_rent": 2985,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 4
+      },
+      {
+        "name": "A3c",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 729,
+        "price_min": 3130,
+        "price_max": 3130,
+        "base_rent_min": 3005,
+        "base_rent_max": 4038,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/494f3f828c9795c0637ab752773daa4c-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/494f3f828c9795c0637ab752773daa4c-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-304",
+            "zpid": "2078219803",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 729,
+            "price": 3130,
+            "base_rent": 3005,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A3e",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 778,
+        "price_min": 3400,
+        "price_max": 3480,
+        "base_rent_min": 3275,
+        "base_rent_max": 4446,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": 1799136000.0,
+        "available_from_at": "2027-01-05T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/f731945f10e53393c7eabb46cb57a820-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/f731945f10e53393c7eabb46cb57a820-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-624",
+            "zpid": "2078618835",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 789,
+            "price": 3400,
+            "base_rent": 3275,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1024",
+            "zpid": "460964778",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 789,
+            "price": 3465,
+            "base_rent": 3340,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1799136000.0,
+            "available_from_at": "2027-01-05T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1124",
+            "zpid": "464767384",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 778,
+            "price": 3480,
+            "base_rent": 3355,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 3
+      },
+      {
+        "name": "A3g",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 781,
+        "price_min": 3422,
+        "price_max": 3422,
+        "base_rent_min": 3297,
+        "base_rent_max": 4415,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/0233bdb5d4b9c7d597c6f8909aebb633-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/0233bdb5d4b9c7d597c6f8909aebb633-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-306",
+            "zpid": "2073366606",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 781,
+            "price": 3422,
+            "base_rent": 3297,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A4",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 801,
+        "price_min": 3533,
+        "price_max": 3533,
+        "base_rent_min": 3408,
+        "base_rent_max": 4519,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/9d1bd12183aaf76610dc13031cba7e4f-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/9d1bd12183aaf76610dc13031cba7e4f-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-1611",
+            "zpid": "464733615",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 801,
+            "price": 3533,
+            "base_rent": 3408,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A4a",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 816,
+        "price_min": 3655,
+        "price_max": 3675,
+        "base_rent_min": 3530,
+        "base_rent_max": 4704,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/c36e4619dd7e8c8574118a2ce9d7ad0a-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/c36e4619dd7e8c8574118a2ce9d7ad0a-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-823",
+            "zpid": "2054191207",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 817,
+            "price": 3655,
+            "base_rent": 3530,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1023",
+            "zpid": "465081739",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 816,
+            "price": 3675,
+            "base_rent": 3550,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 2
+      },
+      {
+        "name": "A4c",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 859,
+        "price_min": 3781,
+        "price_max": 3871,
+        "base_rent_min": 3656,
+        "base_rent_max": 4891,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": 1798531200.0,
+        "available_from_at": "2026-12-29T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/212adf1cf53c8f2c802090a5750b7e0f-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/212adf1cf53c8f2c802090a5750b7e0f-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-517",
+            "zpid": "457042700",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 859,
+            "price": 3811,
+            "base_rent": 3686,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1798531200.0,
+            "available_from_at": "2026-12-29T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-717",
+            "zpid": "2068498712",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 859,
+            "price": 3781,
+            "base_rent": 3656,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1517",
+            "zpid": "466496365",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 859,
+            "price": 3871,
+            "base_rent": 3746,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1799740800.0,
+            "available_from_at": "2027-01-12T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 3
+      },
+      {
+        "name": "A3f",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 780,
+        "price_min": 3854,
+        "price_max": 3854,
+        "base_rent_min": 3729,
+        "base_rent_max": 4806,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": 1800691200.0,
+        "available_from_at": "2027-01-23T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/817c31a76b9cf82e83f21a5524940960-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/817c31a76b9cf82e83f21a5524940960-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-1725",
+            "zpid": "466496363",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 780,
+            "price": 3854,
+            "base_rent": 3729,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1800691200.0,
+            "available_from_at": "2027-01-23T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "A3h",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 798,
+        "price_min": 3900,
+        "price_max": 3900,
+        "base_rent_min": 3775,
+        "base_rent_max": 4855,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "available_from_utc": 1800086400.0,
+        "available_from_at": "2027-01-16T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/a59b895568dbc09a50f9a7a040a35747-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/a59b895568dbc09a50f9a7a040a35747-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-1106",
+            "zpid": "460668965",
+            "beds": 1.0,
+            "baths": 1.0,
+            "sqft": 798,
+            "price": 3900,
+            "base_rent": 3775,
+            "required_monthly_fee_min": 125,
+            "required_monthly_fee_max": 125,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1800086400.0,
+            "available_from_at": "2027-01-16T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      },
+      {
+        "name": "C5a",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1187,
+        "price_min": 4819,
+        "price_max": 4949,
+        "base_rent_min": 4669,
+        "base_rent_max": 5923,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "available_from_utc": 1796371200.0,
+        "available_from_at": "2026-12-04T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/315aff8db0accad7853a82472fc65607-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/315aff8db0accad7853a82472fc65607-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-627",
+            "zpid": "2080688477",
+            "beds": 2.0,
+            "baths": 2.0,
+            "sqft": 1215,
+            "price": 4819,
+            "base_rent": 4669,
+            "required_monthly_fee_min": 150,
+            "required_monthly_fee_max": 150,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1796371200.0,
+            "available_from_at": "2026-12-04T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1527",
+            "zpid": "465930332",
+            "beds": 2.0,
+            "baths": 2.0,
+            "sqft": 1187,
+            "price": 4949,
+            "base_rent": 4799,
+            "required_monthly_fee_min": 150,
+            "required_monthly_fee_max": 150,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 2
+      },
+      {
+        "name": "C6c",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1274,
+        "price_min": 4842,
+        "price_max": 4882,
+        "base_rent_min": 4692,
+        "base_rent_max": 5862,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/9cd5118201343ba7ef25baef1876f022-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/9cd5118201343ba7ef25baef1876f022-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-601",
+            "zpid": "460931463",
+            "beds": 2.0,
+            "baths": 2.0,
+            "sqft": 1274,
+            "price": 4842,
+            "base_rent": 4692,
+            "required_monthly_fee_min": 150,
+            "required_monthly_fee_max": 150,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          },
+          {
+            "unit_number": "Unit 1-1001",
+            "zpid": "462984329",
+            "beds": 2.0,
+            "baths": 2.0,
+            "sqft": 1274,
+            "price": 4882,
+            "base_rent": 4732,
+            "required_monthly_fee_min": 150,
+            "required_monthly_fee_max": 150,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": null,
+            "available_from_at": null,
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 2
+      },
+      {
+        "name": "C6b",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1248,
+        "price_min": 5482,
+        "price_max": 5482,
+        "base_rent_min": 5332,
+        "base_rent_max": 6567,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "available_from_utc": 1800950400.0,
+        "available_from_at": "2027-01-26T08:00:00Z",
+        "lease_term": "3 months, 4 months, 5 months, 6 months, 7 months, 8 months, 9 months, 10 months, 11 months, 12 months, 13 months, 14 months, 15 months, 16 months, 17 months, 18 months",
+        "description": null,
+        "photos": [
+          "https://photos.zillowstatic.com/fp/1c1cb232c8cea48a30e49d4091af4539-r_b.jpg",
+          "https://photos.zillowstatic.com/fp/1c1cb232c8cea48a30e49d4091af4539-o_a.jpg"
+        ],
+        "units": [
+          {
+            "unit_number": "Unit 1-1016",
+            "zpid": "466747963",
+            "beds": 2.0,
+            "baths": 2.0,
+            "sqft": 1248,
+            "price": 5482,
+            "base_rent": 5332,
+            "required_monthly_fee_min": 150,
+            "required_monthly_fee_max": 150,
+            "list_price_includes_required_fees": true,
+            "available_from_utc": 1800950400.0,
+            "available_from_at": "2027-01-26T08:00:00Z",
+            "allowed_pets": [
+              "Dogs",
+              "Cats"
+            ]
+          }
+        ],
+        "units_available": 1
+      }
+    ],
+    "units": [
+      {
+        "unit_number": "Unit 1-507",
+        "zpid": "461454903",
+        "beds": 0.0,
+        "baths": 1.0,
+        "sqft": 577,
+        "price": 2402,
+        "base_rent": 2302,
+        "required_monthly_fee_min": 100,
+        "required_monthly_fee_max": 100,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-607",
+        "zpid": "465772834",
+        "beds": 0.0,
+        "baths": 1.0,
+        "sqft": 577,
+        "price": 2412,
+        "base_rent": 2312,
+        "required_monthly_fee_min": 100,
+        "required_monthly_fee_max": 100,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-710",
+        "zpid": "459621382",
+        "beds": 0.0,
+        "baths": 1.0,
+        "sqft": 581,
+        "price": 2422,
+        "base_rent": 2322,
+        "required_monthly_fee_min": 100,
+        "required_monthly_fee_max": 100,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1797667200.0,
+        "available_from_at": "2026-12-19T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-626",
+        "zpid": "2081601010",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 644,
+        "price": 2883,
+        "base_rent": 2758,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1018",
+        "zpid": "466046299",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 628,
+        "price": 3008,
+        "base_rent": 2883,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1796889600.0,
+        "available_from_at": "2026-12-10T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-503",
+        "zpid": "461671336",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 714,
+        "price": 3060,
+        "base_rent": 2935,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-703",
+        "zpid": "464285023",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 714,
+        "price": 3080,
+        "base_rent": 2955,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-803",
+        "zpid": "464959024",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 714,
+        "price": 3090,
+        "base_rent": 2965,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1003",
+        "zpid": "466323519",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 696,
+        "price": 3110,
+        "base_rent": 2985,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-304",
+        "zpid": "2078219803",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 729,
+        "price": 3130,
+        "base_rent": 3005,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-624",
+        "zpid": "2078618835",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 789,
+        "price": 3400,
+        "base_rent": 3275,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1024",
+        "zpid": "460964778",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 789,
+        "price": 3465,
+        "base_rent": 3340,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1799136000.0,
+        "available_from_at": "2027-01-05T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1124",
+        "zpid": "464767384",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 778,
+        "price": 3480,
+        "base_rent": 3355,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-306",
+        "zpid": "2073366606",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 781,
+        "price": 3422,
+        "base_rent": 3297,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1611",
+        "zpid": "464733615",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 801,
+        "price": 3533,
+        "base_rent": 3408,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-823",
+        "zpid": "2054191207",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 817,
+        "price": 3655,
+        "base_rent": 3530,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1023",
+        "zpid": "465081739",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 816,
+        "price": 3675,
+        "base_rent": 3550,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-517",
+        "zpid": "457042700",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 859,
+        "price": 3811,
+        "base_rent": 3686,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1798531200.0,
+        "available_from_at": "2026-12-29T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-717",
+        "zpid": "2068498712",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 859,
+        "price": 3781,
+        "base_rent": 3656,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1517",
+        "zpid": "466496365",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 859,
+        "price": 3871,
+        "base_rent": 3746,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1799740800.0,
+        "available_from_at": "2027-01-12T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1725",
+        "zpid": "466496363",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 780,
+        "price": 3854,
+        "base_rent": 3729,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1800691200.0,
+        "available_from_at": "2027-01-23T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1106",
+        "zpid": "460668965",
+        "beds": 1.0,
+        "baths": 1.0,
+        "sqft": 798,
+        "price": 3900,
+        "base_rent": 3775,
+        "required_monthly_fee_min": 125,
+        "required_monthly_fee_max": 125,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1800086400.0,
+        "available_from_at": "2027-01-16T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-627",
+        "zpid": "2080688477",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1215,
+        "price": 4819,
+        "base_rent": 4669,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1796371200.0,
+        "available_from_at": "2026-12-04T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1527",
+        "zpid": "465930332",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1187,
+        "price": 4949,
+        "base_rent": 4799,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-601",
+        "zpid": "460931463",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1274,
+        "price": 4842,
+        "base_rent": 4692,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1001",
+        "zpid": "462984329",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1274,
+        "price": 4882,
+        "base_rent": 4732,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": null,
+        "available_from_at": null,
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      },
+      {
+        "unit_number": "Unit 1-1016",
+        "zpid": "466747963",
+        "beds": 2.0,
+        "baths": 2.0,
+        "sqft": 1248,
+        "price": 5482,
+        "base_rent": 5332,
+        "required_monthly_fee_min": 150,
+        "required_monthly_fee_max": 150,
+        "list_price_includes_required_fees": true,
+        "available_from_utc": 1800950400.0,
+        "available_from_at": "2027-01-26T08:00:00Z",
+        "allowed_pets": [
+          "Dogs",
+          "Cats"
+        ]
+      }
+    ],
+    "schools": [
+      {
+        "name": "Skinner Elementary School",
+        "rating": 8,
+        "grades": "PK-8",
+        "level": "PRE_K,ELEMENTARY,MIDDLE",
+        "type": "PUBLIC",
+        "distance": 0.6,
+        "link": "https://www.greatschools.org/illinois/chicago/1350-Skinner-Elementary-School/",
+        "student_count": 1138,
+        "assigned": true
+      },
+      {
+        "name": "Wells Community Academy High School",
+        "rating": 1,
+        "grades": "9-12",
+        "level": "HIGH",
+        "type": "PUBLIC",
+        "distance": 1.8,
+        "link": "https://www.greatschools.org/illinois/chicago/1425-Wells-Community-Academy-High-School/",
+        "student_count": 359,
+        "assigned": true
+      }
+    ],
+    "photos": [
+      {
+        "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_1536.webp",
+        "caption": "Living area with wood-look flooring",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d20a980fa3637ee08b3c56b6af181e46-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_1536.webp",
+        "caption": "Elegant island kitchen with stainless-steel appliances",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/47630a620009b9fe26c8efab7b3eeb99-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_1536.webp",
+        "caption": "Spacious main bedroom",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a816bbfbd1251447bf1d7aaf4bc20b9f-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_1536.webp",
+        "caption": "Designer bathroom with walk-in shower",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f2794ef52c309171acbccae43bb19c35-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_1536.webp",
+        "caption": "Kitchen with under cabinet lighting",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/9d8be2c67979644579befeeb8798b32a-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_1536.webp",
+        "caption": "Spacious kitchen with bar seating and dining nook",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/ab3362c54952cf7a718a0c330cdae12c-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_1536.webp",
+        "caption": "Bedroom with large windows and natural light",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/b20671cb4cc810a6ca738a4860ca1ae2-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_1536.webp",
+        "caption": "Spa bathroom with light custom European cabinetry",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/759a66d21d1ad6dea2c90a5bfe5eb295-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_1536.webp",
+        "caption": "Large walk-in closet with custom shelving",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/904b800a211e9a2e27e4e0dd3e9fac2b-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_1536.webp",
+        "caption": "Studio living area",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/2b0f70eab616b6e403adb3184d46e595-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_1536.webp",
+        "caption": "19th floor resident lounge",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/82488e28794c4ee29c369fe3c933281a-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_1536.webp",
+        "caption": "Resident Lounge",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/6bb782c9c7717dccd7396bcdab43c4cb-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_1536.webp",
+        "caption": "Resident lounge with foosball and shuffleboard table",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f1d1c817a56c1e46e264a7a45baf56f3-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_1536.webp",
+        "caption": "Resident lounge with fireplace and seating area",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/a2cb9478059526fffdc00f56105f0ed9-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_1536.webp",
+        "caption": "Rooftop grill station and dining",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/440b3dd2c1906e3e60ca352673c1533d-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_1536.webp",
+        "caption": "19th floor fire pit & seating",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/1550e33f8adb242dd8cc85cbd103eb1e-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_1536.webp",
+        "caption": "Roof deck pool with stunning city views",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/db6823ea1bc6730ad89c906284358922-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_1536.webp",
+        "caption": "Rooftop lounge area with firepit",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/d56ede5d8e7e29eea6371c379933b241-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_1536.webp",
+        "caption": "Lounge area with hammocks and lawn space",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/16c148d7b759f82282b786420dba509b-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_1536.webp",
+        "caption": "4th floor deck with fire pits",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/f06f149520947449f53522a74e7b4cf0-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_1536.webp",
+        "caption": "Expansive dog run",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/0b36100c48db9871f37d2529cb0bbe3e-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_1536.webp",
+        "caption": "Social lounge with city views",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/fcdaae777f0a5a7832e6380428c5e3bb-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_1536.webp",
+        "caption": "Media room with poker table",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/7e6527bd51558d737a4bec42ff1d7043-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_1536.webp",
+        "caption": "State-of-the-art fitness center with cardio and strength training equipment",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/e95fcf0e4987c8335647e2354dee8085-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_1536.webp",
+        "caption": "Library to lounge or work from home",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/49a500b4681d0fb69da6cead46937011-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_1536.webp",
+        "caption": "Lobby with seating",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/074aa4040f2009f7844648a7fa186b88-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_1536.webp",
+        "caption": "Complimentary coffee served in lobby",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/da9abe12c8ef31599fc1bac7cb22ffc5-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      },
+      {
+        "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_1536.webp",
+        "caption": "AMLI West Loop",
+        "subject_type": null,
+        "sources": [
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_384.webp",
+            "width": 384,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_576.webp",
+            "width": 576,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_768.webp",
+            "width": 768,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_960.webp",
+            "width": 960,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_1152.webp",
+            "width": 1152,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_1344.webp",
+            "width": 1344,
+            "format": "webp"
+          },
+          {
+            "url": "https://photos.zillowstatic.com/fp/046baeb49a3957847efa1c74847d0533-cc_ft_1536.webp",
+            "width": 1536,
+            "format": "webp"
+          }
+        ]
+      }
+    ],
+    "scraped_utc": 1796158291.757369,
+    "scraped_at": "2026-12-01T20:51:31.757369Z"
+  }
+}

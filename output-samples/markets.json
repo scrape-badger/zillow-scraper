@@ -1,0 +1,20 @@
+{
+  "markets": [
+    {
+      "code": "US",
+      "country": "US",
+      "currency": "USD",
+      "locale": "en-US",
+      "name": "United States",
+      "domain": "zillow.com"
+    },
+    {
+      "code": "CA",
+      "country": "CA",
+      "currency": "USD",
+      "locale": "en-US",
+      "name": "Canada (MLS feed on zillow.com)",
+      "domain": "zillow.com"
+    }
+  ]
+}
