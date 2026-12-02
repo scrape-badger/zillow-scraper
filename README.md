@@ -183,7 +183,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (196 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (200 KB)
 
 ### Search recently sold homes
 
@@ -226,7 +226,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-sold.mjs) · [cURL](examples/curl/search-sold.sh) · [Output sample](output-samples/search-sold.json) (190 KB)
+[Node.js](examples/nodejs/search-sold.mjs) · [cURL](examples/curl/search-sold.sh) · [Output sample](output-samples/search-sold.json) (194 KB)
 
 ### Search rentals
 
@@ -297,7 +297,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/property.mjs) · [cURL](examples/curl/property.sh) · [Output sample](output-samples/property.json) (125 KB)
+[Node.js](examples/nodejs/property.mjs) · [cURL](examples/curl/property.sh) · [Output sample](output-samples/property.json) (144 KB)
 
 ### Get an apartment building and its units
 
@@ -398,7 +398,7 @@ A real response from `GET /v1/zillow/search`, trimmed to the first items of each
     "current_page": 1,
     "per_page": 40,
     "total_pages": 20,
-    "total_results": 4975
+    "total_results": 4955
   },
   "map_bounds": {
     "north": 30.519484,
@@ -425,7 +425,7 @@ A real response from `GET /v1/zillow/search`, trimmed to the first items of each
       "date_price_changed_utc": null,
       "date_price_changed_at": null,
       "price_reduction": null,
-      "flex_field_text": "Showcase",
+      "flex_field_text": "Open: Sat 11am-1pm (12/5)",
       "zestimate": null,
       "rent_zestimate": null,
       "tax_assessed_value": 681289,
